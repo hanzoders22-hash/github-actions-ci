@@ -1,1 +1,0 @@
-{"name":"github-actions-ci","version":"1.0.0","private":true,"scripts":{"test":"node test.js","build":"node --check index.js && node index.js"}}
